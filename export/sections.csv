@@ -1,0 +1,208 @@
+id,name,parent,external_id
+253,Шкафы электротехнические,264,shkafy-elektrotekhnicheskie
+254,Люки и комплектующие колодцев для строительства связи и энергетики,255,lyuki-polimerno-peschanye-1964
+255,"Строительство инженерной инфраструктуры связи, энергетики, водоотведения",,stroitelstvo-obektov-infrastruktury-svyazi
+257,Монтаж структурированных кабельных систем,,stroitelstvo-obshchegorodskikh-i-zagorodnykh-obektov
+258,Шкафы и стойки телекоммуникационные,257,stoyki-i-shkafy-dlya-krossovogo-aktivnogo-energeticheskogo-i-klimaticheskogo-oborudovaniya
+259,Шкафы для системы управления дорожным движением АСУДД,257,truby-khrizotiltsementnye-i-aksessuary
+260,Железобетонные смотровые устройства (колодцы) для сетей связи,255,zhelezobetonnye-izdeliya-dlya-kabelnoy-kanalizatsii
+261,Трубы и аксессуары различного назначения,255,truby-dlya-kabelnoy-kanalizatsii
+263,Электротехническое оборудование,264,modulnoe-elektrooborudovanie
+264,Монтаж кабелей связи и энергетики,,montazh-i-izmerenie-mednozhilnykh-kabeley-svyazi
+265,Полимерные смотровые устройства,255,polimernye-smotrovye-ustroystva-dlya-kabelnoy-kanalizatsii
+267,Плиты для строительства кабельной канализации,255,plity-dlya-setey-svyazi
+273,Фундаменты бетонные и железобетонные,255,izdeliya-dlya-obshchegrazhdanskogo-stroitelstva
+274,Специальный инвентарь для монтажа кабеля,255,spetsialnyy-inventar-dlya-svyazistov-lineyshchikov
+275,Средства ограждения и оповещения,255,sredstva-ograzhdeniya
+276,Кроссы и шкафы оптические,277,stantsionnaya-storona-vols
+277,Монтаж оптических кабелей связи,,montazh-i-izmereniya-opticheskikh-kabeley-svyazi
+279,Кабеленесущие системы,257,kabelenesushchie-sistemy
+280,Заземление и молниезащита,255,zazemlenie-i-molniezashchita
+281,Компоненты СКС,257,strukturirovannye-kabelnye-sistemy
+282,"Приборы, инструменты и аксессуары для работы ВОЛС",277,pribory-i-instrumenty-dlya-vols
+283,Арматура для подвески оптических кабелей,277,armatura-dlya-podveski-opticheskikh-kabeley
+284,Муфты и аксессуары для оптических кабелей,277,mufty-dlya-opticheskikh-kabeley
+285,Муфты для кабелей с оболочками из полиэтилена,264,mufty-dlya-kabeley-s-obolochkami-iz-polietilena
+286,Монтажные материалы для работы с электрическими кабелями связи,264,montazhnye-materialy-dlya-raboty-s-elektricheskimi-kabelyami-svyazi
+287,Муфты для силовых кабелей,264,termousazhivaemye-kabelnye-mufty-i-aksessuary
+288,Компоненты оптических сетей,277,abonentskaya-storona-vols
+291,"Муфты для кабелей с оболочками из свинца, алюминия или стали",264,mufty-dlya-kabeley-s-obolochkami-iz-svintsa-alyuminiya-ili-stali
+292,Источники питания и АКБ,257,istochniki-pitaniya
+293,Активное сетевое оборудование,257,aktivnoe-setevoe-oborudovanie
+294,Муфты для кабелей связи на объектах РЖД,264,mufty-dlya-zheleznykh-dorog
+295,Арматура для подвески электрических кабелей и грозотроса,264,chugunnye-i-metallicheskie-izdeliya-dlya-naruzhnykh-kommunikatsiy
+296,Приборы и инструменты для работы с электрическими кабелями связи,264,pribory-i-instrumenty-dlya-raboty-s-elektricheskimi-kabelyami-svyazi
+297,Оконечные устройства для электрических кабелей связи,264,okonechnye-ustroystva-dlya-elektricheskikh-kabeley-svyazi
+299,Оптические кабели связи,277,opticheskie-kabeli-svyazi
+317,Муфты оптические,284,mufty_opticheskie
+318,Общие аксессуары,284,obshchie_aksessuary
+319,Изделия для подвеса муфт и запаса кабеля,284,izdeliya_dlya_podvesa_muft_i_zapasa_kabelya
+320,Вставки ремонтные оптические (ВРО),284,vstavka_vro
+321,Аварийный транспортировочный кабельный комплект (АТКК),284,avariynyy_kabelnyy_komplekt_atkk
+322,Оптические стоечные кроссы,276,opticheskie-stoechnye-krossy
+323,Оптические настенные кроссы,276,opticheskie-nastennye-krossy
+324,Шнуры оптические (патч-корды),288,shnury-opticheskie-patch-kordy
+325,Шнуры оптические (пигтейлы),288,shnury-opticheskie-pigteyly-3015
+326,Адаптеры оптические,288,adaptery-opticheskie-3016
+327,Оптические разветвители (сплиттеры),288,opticheskie-razvetviteli-splittery
+328,Претерминированные кабельные сборки,288,preterminirovannye-kabelnye-sborki-3018
+329,Абонентские подвесные дроп-кабели (патч-корды),288,abonentskie-podvesnye-drop-kabeli-patch-kordy
+330,Аттенюаторы оптические,288,attenyuatory_opticheskie
+331,Механические соединители и неполируемые коннекторы,288,mekhanicheskie_soediniteli_i_nepoliruemye_konnektory
+335,Оптические распределительные шкафы и коробки (ОРШ и ОРК),276,opticheskie_raspredelitelnye_shkafy_i_korobki_orsh_i_ork
+336,Оптические кроссы высокой плотности,276,opticheskie_krossy_vysokoy_plotnosti
+337,Оптические уличные кроссы,276,optichiskie_ulichnye_krossy
+339,Тросы и комплектующие,283,montazhnye-prisposobleniya
+340,Узлы крепления,283,uzly-krepleniya-3024
+341,Натяжная и поддерживающая арматура,283,natyazhnaya-i-podderzhivayushchaya-armatura
+342,Защитная арматура,283,zashchitnaya-armatura
+343,Сцепная арматура,283,stsepnaya-armatura-3027
+345,Инструменты для монтажа,295,montazhnye-prisposobleniya-3030
+346,Узлы крепления,295,uzly-krepleniya-3029
+347,Натяжная и поддерживающая арматура,295,natyazhnaya-i-podderzhivayushchaya-armatura-3034
+348,Защитная арматура,295,zashchitnaya-armatura-3031
+349,Сцепная арматура,295,stsepnaya-armatura-3036
+350,Изоляторы,295,izolyatory-3035
+351,Арматура для СИП,295,armatura-dlya-sip-3028
+353,Оборудование для ВЛ,295,oborudovanie-dlya-vl-3032
+354,Колодцы ЖБИ,260,kolodtsy_kabelnye
+405,Гидроизоляционные материалы,260,gidroizolyatsionnye_materialy
+406,Кольца ЖБИ,260,koltsa_zhbi
+407,Трубы ССД-Пайп,261,truby_pnd_ssd_payp
+408,Аксессуары для труб ССД-Пайп,261,aksessuary_dlya_trub_pnd_ssd_payp
+409,Трубы хризотилцементные,261,truby_khrizotsiltsementnye
+410,Аксессуары для х/ц труб,261,aksessuary_dlya_kh_ts_trub
+412,Фундаменты светофоров,273,fundamenty_svetoforov
+413,Аксессуары для фундаментов,273,aksessuary_dlya_fundamentov
+414,Фундаменты СЦБ для РЖД,273,fundamenty_stsb_dlya_rzhd
+415,Камеры и колодцы пластиковые,265,kamery-i-kolodtsy-plastikovye
+416,Аксессуары для пластиковых смотровых устройств,265,aksesuary-dlya-plastikovykh-smotrovykh-ustroystv
+417,"Консоли, ерши, кронштейны",254,konsoli-ershi-kronshteyny-3043
+418,Люки колодцев,254,lyuki-kolodtsev
+419,Антивандальные запорные устройства,254,antivandalnye-zapornye-ustroystva
+420,Дождеприемники,254,dozhdepriemniki
+421,Комплектующие для люков и запорных устройств,254,aksessuary-dlya-lyukov
+422,Изделия для обозначения кабельных трасс,275,izdeliya_dlya_oboznacheniya_kabelnykh_trass
+423,"Дорожные столбики, пластины и ИДН",275,dorozhnye_stolbiki_plastiny_i_idn
+424,Аварийные и защитные ограждения,275,avariynye_i_zashchitnye_ograzhdeniya
+425,Аксессуары для установки ограждений,275,aksessuary_dlya_ustanovki_ograzhdeniy
+426,Конусы,275,konusy
+427,Средства защиты кабеля,275,sredstva_zashchity_kabelya
+428,Колодцы ЖБИ ССД-Пайп,260,kolodtsy_zhbi_ssd_payp
+429,Колодцы ЖБИ ККСС,260,kolodtsy-zhbi-kkss
+430,Трубы со структурированной стенкой,261,truby-pnd
+431,Трубы ПНД технические,261,truby-elektrotekhnicheskie
+432,Трубы ПНД напорные,261,fittingi-i-aksessuary-dlya-elektrotekhnicheskikh-trub
+433,Трубы ПНД ЗПТ,261,truby_pnd_zpt
+434,Трубы электротехнические,261,truby_elektrotekhnicheskie
+435,Фитинги и аксессуары для труб со структурированной стенкой,261,fittingi-i-aksessuary-dlya-trub-pnd
+436,Фитинги и аксессуары для труб ПНД,261,fitingi_i_aksessuary_dlya_trub_pnd
+437,Аксессуары для электротехнических труб,261,aksessuary_dlya_elektrotekhnicheskikh_trub
+438,Муфты свинцовые,291,mufty_svintsovye
+439,Муфты-трубы,291,mufty_truby
+440,Ремонтные комплекты,291,remontnye_komplekty
+442,Аксессуары для свинцовых муфт,291,aksessuary_dlya_svintsovykh_muft
+443,Муфты свинцовые для ЖД,294,mufty_svintsovye_dlya_zhd
+444,Муфты термоусаживаемые для ЖД,294,mufty_termousazhivaemye_dlya_zhd
+445,Муфты полиэтиленовые защитные,294,mufty_polietilenovye_zashchitnye
+446,Муфты газонепроницаемые (ГМВИ),294,mufty_gmvi
+447,Муфты полиэтиленовые для кабелей типа ТПП,285,mufty_mpp_i_mrp
+449,"Муфты полиэтиленовые для кабелей КСПП, ЗКП, ЗКВ",285,mufty_polietilenovye_dlya_kabeley_kspp_zkp_zkv
+450,Муфты компрессионные и термоусаживаемые для кабелей ТПП,285,mufty_kompressionnye_i_termousazhivaemye_dlya_kabeley_tpp
+451,Кабельные муфты,287,kabelnye_mufty
+453,Муфты кабельные универсальные для ЖД,294,mufty_kabelnye_universalnye_dlya_zhd
+454,Ленты монтажные,286,lenty_montazhnye
+455,Термоусаживаемые компоненты,286,termousazhivaemye_komponenty
+457,Соединители для медных жил,286,soediniteli_dlya_mednykh_zhil
+458,Изделия для заземления кабелей,286,izdeliya_dlya_zazemleniya_kabeley
+459,Пайка и изолирование скруток,286,payka_i_izolirovanie_skrutok
+460,Расходные материалы для монтажа и разделки кабеля,286,raskhodnye_materialy_dlya_montazha_i_razdelki_kabelya
+461,Хомуты,286,khomuty
+462,Шкафы кроссовые,297,shkafy_krossovye
+463,Плинты телефонные,297,plinty
+464,"Боксы, рамки и несущие для плинтов",297,boksy_ramki_i_nesushchie_dlya_plintov
+465,Ящики кабельные,297,yashchiki_kabelnye
+466,Шкафы распределительные,297,shkafy_raspredelitelnye
+467,Коробки телефонные,297,korobki_telefonnye
+468,Боксы телефонные БММ,297,boksy_bmm
+469,Модули абонентского ввода,297,moduli_abonentskogo_vvoda
+470,Фурнитура для телефонии,297,furnitura_dlya_telefonii
+471,Трассо-дефектоискатели,296,trasso_defektoiskateli
+472,Маркеры и маркероискатели,296,markery_i_markeroiskateli
+473,Металлоискатели,296,metalloiskateli
+474,Приборы для поиска и тестирования телефонных пар,296,pribory_dlya_poiska_i_testirovaniya_telefonnykh_par
+475,Приборы для кабельных линий,296,pribory_dlya_kabelnykh_liniy
+476,Приборы для кабельных сетей,296,pribory_dlya_kabelnykh_setey
+477,Приборы для СКС,296,pribory_dlya_sks
+479,Приборы электроизмерительные,296,pribory_elektroizmeritelnye
+480,Средства защиты и малой механизации,296,sredstva_zashchity_i_maloy_mekhanizatsii
+481,Приборы для проверки аккумуляторных батарей,296,pribory_dlya_proverki_akkumulyatornykh_batarey
+482,Инструменты для работы с кабелем,264,instrumenty_dlya_raboty_s_kabelem
+483,Наборы инструментов,482,nabory_instrumentov
+484,Отвертки,482,otvertki
+485,Инструмент для работы с оптическим кабелем,282,instrument_dlya_raboty_s_opticheskim_kabelem
+486,Аксессуары для работы с волокном,282,aksessuary_dlya_raboty_s_voloknom
+487,Сварочные аппараты,282,svarochnye_apparaty
+488,Скалыватели,282,skalyvateli
+489,Рефлектометры оптические ,282,opticheskie_reflektometry
+490,Тестеры оптические,282,testery_opticheskie
+491,Измерители оптической мощности,282,izmeriteli_opticheskoy_moshchnosti
+492,Источники оптического излучения,282,istochniki_opticheskogo_izlucheniya
+493,Источники видимого излучения,282,istochniki_vidimogo_izlucheniya
+494,Аттенюаторы оптические,282,attenyuatory_opticheskie1
+495,Детекторы активных волокон,282,detektory_aktivnykh_volokon
+496,Микроскопы и видеомикроскопы,282,mikroskopy_i_videomikroskopy
+497,Волоконно-оптические телефоны,282,volokonno_opticheskie_telefony
+498,Ленты монтажные и замки,283,lenty_montazhnye_i_zamki
+499,Клещи натяжные,283,kleshchi_natyazhnye
+500,Талрепы,283,talrepy
+501,Стойки телекоммуникационные,258,stoyki_telekommunikatsionnye
+502,Шкафы напольные,258,shkafy_napolnye
+503,Шкафы настенные,258,shkafy_nastennye
+504,Шкафы климатические,258,shkafy_klimaticheskie
+505,Аксессуары для шкафов и стоек,258,aksessuary_dlya_shkafov
+506,Шкафы антивандальные,258,shkafy_antivandalnye
+507,Вентиляторные модули,258,ventilyatornye_moduli
+508,Блоки розеток PDU,258,bloki_rozetok
+510,Аксессуары для климатических шкафов,258,aksessuary_dlya_klimaticheskikh_shkafov
+511,Шкафы квартирные и подъездные,258,shkafy_kvartirnye_i_podezdnye
+512,Витая пара,281,vitaya_para
+513,Патч-панели,281,patch_paneli
+514,Патч-корды UTP,281,patch_kordy_utp
+515,Фурнитура для СКС,281,furnitura_dlya_sks
+516,Провода и кабели,281,provoda_i_kabeli
+517,SFP модули,293,sfp_moduli
+518,Медиаконвертеры,293,mediakonvertery
+519,Источники бесперебойного питания,292,istochniki_bespereboynogo_pitaniya
+520,Аккумуляторные батареи,292,akkumulyatornye_batarei
+521,Шкафы всепогодные для дорожной автоматики,259,shkafy_vsepogodnye_dlya_dorozhnoy_avtomatiki
+522,Шкафы проектного исполнения,259,shkafy_proektnogo_ispolneniya
+523,Прочие изделия,259,prochie_izdeliya
+524,Гасители вибрации,295,gasiteli_vibratsii
+525,Горелки и фены,482,gorelki_i_feny
+529,Автоматические выключатели,263,avtomaticheskie_vyklyuchateli
+530,Дифференциальные автоматы,263,differentsialnye_avtomaty
+531,Устройства защитного отключения УЗО,263,ustroystva_zashchitnogo_otklyucheniya_uzo
+532,Прочие модульные устройства,263,prochie_modulnye_ustroystva
+533,Корпуса электрические и акссесуары к ним,263,korpusa_elektricheskie_i_akssesuary_k_nim
+534,Монтажные материалы для электрических кабелей,263,montazhnye_materialy_dlya_elektricheskikh_kabeley
+535,Греющий кабель,263,greyushchiy_kabel
+544,Модульное заземление,280,modulnoe_zazemlenie
+545,Молниеприемники,280,molniepriemniki
+546,Аксессуары для заземления,280,aksessuary_dlya_zazemleniya
+547,Устройства для заготовки каналов УЗК,274,ustroystva_dlya_zagotovki_kanalov_uzk
+548,Аксессуары для заготовки каналов,274,aksessuary_dlya_zagotovki_kanalov
+549,Аксессуары для кабельной канализации,274,aksessuary_dlya_kabelnoy_kanalizatsii
+550,Козлы и подъемные механизмы,274,kozly_i_podemnye_mekhanizmy
+607,Аксессуары к оптическим стоечным кроссам ,276,aksessuary_k_opticheskim_stoechnym_krossam_
+608,Инструмент для витой пары и коаксиального кабеля,482,instrument_dlya_vitoy_pary_i_koaksialnogo_kabelya
+609,Ножницы,482,nozhnitsy
+610,Бокорезы и кусачки,482,bokorezy_i_kusachki
+611,Пассатижи и плоскогубцы,482,passatizhi_i_ploskogubtsy
+612,Клещи,482,kleshchi
+613,Кабельрезы,482,kabelrezy
+614,Ножи,482,nozhi
+615,Стрипперы,482,strippery
+616,Ножовки,482,nozhovki
+618,Паяльники,482,payalniki
+631,Зажимы крепления шлейфа оптического кабеля,283,zazhimy_krepleniya_shleyfa_opticheskogo_kabelya

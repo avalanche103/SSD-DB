@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+
+{% block title %}Разделы - SSD Каталог{% endblock %}
+
+{% block content %}
+<h1>Разделы каталога</h1>
+
+<div class="card">
+    <div class="card-header">
+        <h5>Все разделы ({{ sections|length }})</h5>
+    </div>
+    <div class="card-body">
+        {% if sections %}
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Название</th>
+                        <th>Родитель</th>
+                        <th>Внешний ID</th>
+                        <th>Товаров</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for section in sections %}
+                    <tr>
+                        <td>{{ section.id }}</td>
+                        <td style="padding-left: {{ section.level * 20 }}px;">{{ section.name }}</td>
+                        <td>{{ section.parent or '-' }}</td>
+                        <td>{{ section.external_id or '-' }}</td>
+                        <td>
+                            <span class="badge bg-primary">{{ section.product_count }}</span>
+                        </td>
+                        <td>
+                            <a href="/products?section_id={{ section.id }}" class="btn btn-sm btn-outline-primary">
+                                Просмотр товаров
+                            </a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <p class="text-muted">Разделы не загружены. Запустите импорт данных.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
